@@ -2239,4 +2239,4 @@ class MgKhantScannerApp(App):
         self.title = "MG KHANT MIKROTIK SCANNER"
         return ScannerUI()
 if __name__ == "__main__":
-    MgKhantScannerApp().run()
+    MgKhantScannerApp().run()y
